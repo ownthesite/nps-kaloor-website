@@ -59,7 +59,7 @@ const committeeMembers = [
     image: '/management/raneesh.jpeg',
   },
   {
-    name: 'Muhammed Ashif T S',
+    name: 'Mohammed Hashif T S',
     role: 'Committee Member',
     image: '/management/ashif.jpeg',
   },
