@@ -264,6 +264,63 @@ const teachingStaff = [
     qualification: "M.Sc",
     professionalQualification: "B.Ed",
   },
+  {
+    slNo: 36,
+    name: "AMINA C.A",
+    designation: "PRT",
+    qualification: "",
+    professionalQualification: "",
+  },
+  {
+    slNo: 37,
+    name: "SHADIYA ARIF",
+    designation: "Faculty",
+    qualification: "",
+    professionalQualification: "",
+  },
+  {
+    slNo: 38,
+    name: "REMYA CHANDRAN",
+    designation: "Faculty",
+    qualification: "",
+    professionalQualification: "",
+  },
+  {
+    slNo: 39,
+    name: "SREELAKSHMI K A",
+    designation: "Faculty",
+    qualification: "",
+    professionalQualification: "",
+  },
+  {
+    slNo: 40,
+    name: "DHANYA C R",
+    designation: "Faculty",
+    qualification: "",
+    professionalQualification: "",
+  },
+  {
+    slNo: 41,
+    name: "NEETHU THANKAPPAN",
+    designation: "Faculty",
+    qualification: "",
+    professionalQualification: "",
+  },
+  {
+    slNo: 42,
+    name: "NEENU SHOLY",
+    designation: "PRT",
+    qualification: "",
+    professionalQualification: "",
+  },
+  {
+    slNo: 43,
+    name: "HASBI V A",
+    designation: "PRT",
+    qualification: "",
+    professionalQualification: "",
+  },
+
 ];
 
 const nonTeachingStaff = [
