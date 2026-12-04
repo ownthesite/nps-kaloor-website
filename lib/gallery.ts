@@ -447,6 +447,14 @@ export const galleryEvents: GalleryEvent[] = [
     category: 'Health & Wellness',
     year: '2024',
   },
+  {
+    slug: 'artevia_artfest_2026',
+    title: 'Artevia Artfest 2026',
+    cover: '/events-gallery/artevia_artfest_2026/artevia-artfest-2026-01.webp',
+    count: 18,
+    category: 'Arts & Culture',
+    year: '2026',
+  },
 ]
 
 export function generateImages(
