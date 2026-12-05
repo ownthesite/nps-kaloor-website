@@ -455,6 +455,35 @@ export const galleryEvents: GalleryEvent[] = [
     category: 'Arts & Culture',
     year: '2026',
   },
+
+  {
+    slug: 'annual_sports_meet_2026',
+    title: 'Annual Sports Meet 2026',
+    cover: '/events-gallery/annual_sports_meet_2026/annual-sports-meet-2026-01.webp',
+    count: 8,
+    category: 'Sports',
+    year: '2026',
+  },
+  {
+    slug: 'medical_camp_2026',
+    title: 'Medical Camp 2026',
+    cover: '/events-gallery/medical_camp_2026/medical-camp-2026-01.webp',
+    count: 4,
+    category: 'Health Programs',
+    year: '2026',
+  },
+
+  {
+    slug: 'childrens_day_2026',
+    title: "Children's Day 2026",
+    cover: '/events-gallery/childrens_day_2026/childrens-day-2026-01.webp',
+    count: 5,
+    category: 'School Events',
+    year: '2026',
+  },
+
+
+
 ]
 
 export function generateImages(

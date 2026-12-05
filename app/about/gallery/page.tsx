@@ -65,7 +65,7 @@ export default function GalleryPage() {
       </section>
 
       {/* Stats Section */}
-      
+
 
       {/* Categories Section */}
       <section className="pb-20 pt-20">
@@ -100,63 +100,65 @@ export default function GalleryPage() {
 
           {/* Gallery Grid */}
           <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {galleryEvents.map((event) => (
-              <Link
-                key={event.slug}
-                href={`/about/gallery/${event.slug}`}
-                className="group"
-              >
-                <Card className="h-full overflow-hidden rounded-[30px] border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-                  {/* Image */}
-                  <div className="relative overflow-hidden">
-                    <div className="absolute inset-x-0 top-0 z-10 h-24 bg-gradient-to-b from-black/30 to-transparent" />
+            {[...galleryEvents]
+              .sort((a, b) => Number(b.year || 0) - Number(a.year || 0))
+              .map((event) => (
+                <Link
+                  key={event.slug}
+                  href={`/about/gallery/${event.slug}`}
+                  className="group"
+                >
+                  <Card className="h-full overflow-hidden rounded-[30px] border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                    {/* Image */}
+                    <div className="relative overflow-hidden">
+                      <div className="absolute inset-x-0 top-0 z-10 h-24 bg-gradient-to-b from-black/30 to-transparent" />
 
-                    <div className="relative aspect-square overflow-hidden">
-                      <Image
-                        src={event.cover}
-                        alt={event.title}
-                        fill
-                        className="object-cover transition-transform duration-700 group-hover:scale-110"
-                      />
-                    </div>
-                  </div>
-
-                  {/* Content */}
-                  <CardContent className="p-6">
-                    {/* Tags */}
-                    <div className="mb-5 flex flex-wrap items-center gap-2">
-                      {event.category && (
-                        <div className="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold tracking-wide text-slate-700">
-                          {event.category}
-                        </div>
-                      )}
-
-                      {event.year && (
-                        <div className="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold tracking-wide text-slate-700">
-                          {event.year}
-                        </div>
-                      )}
-                    </div>
-
-                    {/* Title */}
-                    <h3 className="line-clamp-2 text-xl font-black tracking-tight text-slate-900">
-                      {event.title}
-                    </h3>
-
-                    {/* Footer */}
-                    <div className="mt-6 flex items-center justify-between">
-                      <p className="text-sm font-medium text-slate-600">
-                        {event.count} Photos
-                      </p>
-
-                      <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-slate-100 transition-all duration-300 group-hover:bg-[#2c3575]">
-                        <ArrowRight className="h-4 w-4 text-slate-700 transition-colors duration-300 group-hover:text-white" />
+                      <div className="relative aspect-square overflow-hidden">
+                        <Image
+                          src={event.cover}
+                          alt={event.title}
+                          fill
+                          className="object-cover transition-transform duration-700 group-hover:scale-110"
+                        />
                       </div>
                     </div>
-                  </CardContent>
-                </Card>
-              </Link>
-            ))}
+
+                    {/* Content */}
+                    <CardContent className="p-6">
+                      {/* Tags */}
+                      <div className="mb-5 flex flex-wrap items-center gap-2">
+                        {event.category && (
+                          <div className="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold tracking-wide text-slate-700">
+                            {event.category}
+                          </div>
+                        )}
+
+                        {event.year && (
+                          <div className="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold tracking-wide text-slate-700">
+                            {event.year}
+                          </div>
+                        )}
+                      </div>
+
+                      {/* Title */}
+                      <h3 className="line-clamp-2 text-xl font-black tracking-tight text-slate-900">
+                        {event.title}
+                      </h3>
+
+                      {/* Footer */}
+                      <div className="mt-6 flex items-center justify-between">
+                        <p className="text-sm font-medium text-slate-600">
+                          {event.count} Photos
+                        </p>
+
+                        <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-slate-100 transition-all duration-300 group-hover:bg-[#2c3575]">
+                          <ArrowRight className="h-4 w-4 text-slate-700 transition-colors duration-300 group-hover:text-white" />
+                        </div>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </Link>
+              ))}
           </div>
         </div>
       </section>
